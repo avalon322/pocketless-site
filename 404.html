@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocketless</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/assets/favicon.png">
+<script>
+// A path typed in capitals is retried in lower case; anything else goes to the home page.
+(function () {
+  var path = location.pathname;
+  var lower = path.toLowerCase();
+  location.replace(lower !== path ? lower : "/");
+})();
+</script>
+</head>
+<body style="margin:0;background:#07090C"></body>
+</html>
