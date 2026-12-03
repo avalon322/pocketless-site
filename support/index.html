@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · Pocketless</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07090C">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+:root { color-scheme: dark; --bg: #07090C; --text: #F3F5F7; --muted: #9AA4B0; --line: #1C222B; --card: #0F1318;
+        --accent: #D7FF3A; --accent-ink: #0B0F05; --error: #FF7A6E; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.55; -webkit-text-size-adjust: 100%;
+       font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 64px; }
+header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700;
+         font-size: 18px; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.langs { display: flex; gap: 4px; }
+.langs button { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 999px;
+                padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.langs button[aria-pressed="true"] { color: var(--text); border-color: var(--muted); }
+nav { display: flex; gap: 18px; margin: 20px 0 8px; font-size: 15px; flex-wrap: wrap; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a[aria-current="page"] { color: var(--text); font-weight: 650; }
+h1 { font-size: 32px; letter-spacing: -.02em; margin: 24px 0 4px; line-height: 1.15; }
+.updated { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+h2 { font-size: 19px; margin: 28px 0 8px; }
+p { margin: 0 0 10px; }
+.lead { font-size: 18px; color: var(--muted); }
+section[lang] { display: none; }
+section[lang].on { display: block; }
+form { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin: 22px 0; }
+label { display: block; font-size: 14px; color: var(--muted); margin: 0 0 6px; }
+input, textarea { width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--line);
+                  border-radius: 12px; padding: 12px; font: inherit; font-size: 16px; margin: 0 0 14px; }
+input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+textarea { min-height: 140px; resize: vertical; }
+.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+button.send { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 999px; padding: 13px 22px;
+              font: inherit; font-weight: 700; font-size: 16px; cursor: pointer; min-width: 140px; }
+button.send:disabled { opacity: .6; cursor: default; }
+.status { margin: 12px 0 0; min-height: 1.5em; }
+.status.err { color: var(--error); }
+.note { color: var(--muted); font-size: 14px; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="32" height="32">Pocketless</a><div class="langs"><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="uk" aria-pressed="false">UK</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div></header>
+<nav><a href="/support/" data-en="Support" data-uk="Підтримка" data-es="Soporte" aria-current="page">Support</a><a href="/privacy/" data-en="Privacy" data-uk="Приватність" data-es="Privacidad">Privacy</a><a href="/terms/" data-en="Terms" data-uk="Правила" data-es="Reglas">Terms</a></nav>
+<main><section lang="en"><h1>Support</h1><p class="lead">A question, a problem or an idea? Write to us, and we will answer by email.</p><form data-api="https://81-27-103-112.sslip.io/support" data-lang="en" data-texts="{&quot;sending&quot;: &quot;Sending…&quot;, &quot;ok&quot;: &quot;Thank you! We got your message and will answer by email.&quot;, &quot;bad_email&quot;: &quot;Check the email address.&quot;, &quot;bad_text&quot;: &quot;Write a bit more: at least a few words.&quot;, &quot;limit&quot;: &quot;Too many messages. Please try again in an hour.&quot;, &quot;fail&quot;: &quot;Could not send. Check the internet and try again.&quot;}" novalidate><label for="email-en">Your email</label><input id="email-en" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required><label for="text-en">Message</label><textarea id="text-en" name="text" maxlength="2000" placeholder="What happened, which watch and which phone" required></textarea><div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div><button class="send" type="submit">Send</button><p class="status" role="status" aria-live="polite"></p><p class="note">We use your email only to answer you. Details are on the Privacy page.</p></form><h2>Watch not connecting</h2><p>Open Garmin Connect, make sure the watch is connected there, then tap Choose watch in Pocketless.</p><h2>Nothing new on the watch</h2><p>The watch picks up changes in the background when the phone is nearby; it can take a few minutes. Keep Pocketless running in the background.</p></section><section lang="uk"><h1>Підтримка</h1><p class="lead">Питання, проблема чи ідея? Напишіть нам, і ми відповімо на пошту.</p><form data-api="https://81-27-103-112.sslip.io/support" data-lang="uk" data-texts="{&quot;sending&quot;: &quot;Надсилаємо…&quot;, &quot;ok&quot;: &quot;Дякуємо! Повідомлення отримали, відповімо на пошту.&quot;, &quot;bad_email&quot;: &quot;Перевірте адресу пошти.&quot;, &quot;bad_text&quot;: &quot;Напишіть трохи більше: хоча б кілька слів.&quot;, &quot;limit&quot;: &quot;Забагато повідомлень. Спробуйте за годину.&quot;, &quot;fail&quot;: &quot;Не вдалося надіслати. Перевірте інтернет і спробуйте ще раз.&quot;}" novalidate><label for="email-uk">Ваша пошта</label><input id="email-uk" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required><label for="text-uk">Повідомлення</label><textarea id="text-uk" name="text" maxlength="2000" placeholder="Що сталося, який годинник і який телефон" required></textarea><div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div><button class="send" type="submit">Надіслати</button><p class="status" role="status" aria-live="polite"></p><p class="note">Пошту ми використовуємо лише для відповіді. Докладно на сторінці «Приватність».</p></form><h2>Годинник не підключається</h2><p>Відкрийте Garmin Connect, перевірте, що годинник там під&#x27;єднано, і натисніть «Вибрати годинник» у Pocketless.</p><h2>На годиннику нічого нового</h2><p>Годинник забирає зміни у фоні, коли телефон поруч; це може зайняти кілька хвилин. Не закривайте Pocketless повністю.</p></section><section lang="es"><h1>Soporte</h1><p class="lead">¿Una pregunta, un problema o una idea? Escríbenos y te responderemos por correo.</p><form data-api="https://81-27-103-112.sslip.io/support" data-lang="es" data-texts="{&quot;sending&quot;: &quot;Enviando…&quot;, &quot;ok&quot;: &quot;¡Gracias! Recibimos tu mensaje y te responderemos por correo.&quot;, &quot;bad_email&quot;: &quot;Revisa la dirección de correo.&quot;, &quot;bad_text&quot;: &quot;Escribe un poco más: al menos unas palabras.&quot;, &quot;limit&quot;: &quot;Demasiados mensajes. Inténtalo dentro de una hora.&quot;, &quot;fail&quot;: &quot;No se pudo enviar. Revisa internet e inténtalo de nuevo.&quot;}" novalidate><label for="email-es">Tu correo</label><input id="email-es" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required><label for="text-es">Mensaje</label><textarea id="text-es" name="text" maxlength="2000" placeholder="Qué pasó, qué reloj y qué teléfono" required></textarea><div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div><button class="send" type="submit">Enviar</button><p class="status" role="status" aria-live="polite"></p><p class="note">Usamos tu correo solo para responderte. Más en la página Privacidad.</p></form><h2>El reloj no se conecta</h2><p>Abre Garmin Connect, comprueba que el reloj esté conectado allí y pulsa Elegir reloj en Pocketless.</p><h2>No hay nada nuevo en el reloj</h2><p>El reloj recoge los cambios en segundo plano cuando el teléfono está cerca; puede tardar unos minutos. No cierres Pocketless del todo.</p></section></main>
+<footer>Pocketless · pocketless.app</footer>
+</div>
+<script>
+(function () {
+  var langs = ["en", "uk", "es"];
+  var saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  var asked = (new URLSearchParams(location.search)).get("lang");
+  var browser = (navigator.language || "en").slice(0, 2).toLowerCase();
+  if (browser === "ru") browser = "uk";
+  var lang = [asked, saved, browser].filter(function (l) { return langs.indexOf(l) >= 0; })[0] || "en";
+  function show(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.querySelectorAll("section[lang]").forEach(function (s) { s.classList.toggle("on", s.lang === l); });
+    document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === l); });
+    document.querySelectorAll("nav a").forEach(function (a) { a.textContent = a.dataset[l] || a.textContent; });
+    var h = document.querySelector("section[lang].on h1");
+    if (h) document.title = h.textContent + " · Pocketless";
+  }
+  document.querySelectorAll(".langs button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      try { localStorage.setItem("lang", b.dataset.lang); } catch (e) {}
+      show(b.dataset.lang);
+    });
+  });
+  show(lang);
+
+  document.querySelectorAll("form[data-api]").forEach(function (form) {
+    var texts = JSON.parse(form.dataset.texts), status = form.querySelector(".status"), button = form.querySelector("button");
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var email = form.email.value.trim(), text = form.text.value.trim();
+      status.className = "status err";
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { status.textContent = texts.bad_email; return; }
+      if (text.length < 5) { status.textContent = texts.bad_text; return; }
+      button.disabled = true;
+      status.className = "status";
+      status.textContent = texts.sending;
+      fetch(form.dataset.api, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: email, text: text, lang: form.dataset.lang, website: form.website.value })
+      }).then(function (r) {
+        if (r.ok) { status.textContent = texts.ok; form.text.value = ""; return; }
+        status.className = "status err";
+        status.textContent = r.status === 429 ? texts.limit : r.status === 400 ? texts.bad_email : texts.fail;
+        button.disabled = false;
+      }, function () {
+        status.className = "status err";
+        status.textContent = texts.fail;
+        button.disabled = false;
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
